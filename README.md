@@ -20,3 +20,4 @@ To-Do:
 
 PID Theory:
 * [Example tutorial](https://zbotic.in/pid-controller-tutorial-theory-arduino-implementation-guide/?srsltid=AY6E961s1Qy0_CE1GEd2Ha1TtjIVdNX3FlRTP0gq-dwLzqbi-If579M3)
+* [Gyro + accelerometer specific tutorial](https://randomnerdtutorials.com/esp32-mpu-6050-accelerometer-gyroscope-arduino/)
